@@ -153,7 +153,7 @@ export function AtsChangeOtpPanel({ token, forced, onChanged }: Props) {
         title={forced ? "Set a new access code" : "Change access code"}
         description={
           forced
-            ? "Same flow as HotCol Emp portal OTP: current code from Manager, then your own code."
+            ? "Same flow as HostPilot Emp portal OTP: current code from Manager, then your own code."
             : "Update the unlock code for your ATS Admin role. Use 6 alphanumeric characters."
         }
         icon={<ShieldCheck className="h-5 w-5" />}

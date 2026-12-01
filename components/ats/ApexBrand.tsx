@@ -53,14 +53,14 @@ export function ApexBrandMark({
   );
 }
 
-/** Wordmark: tenant logo + Apex · HotCol / product · property name. */
+/** Wordmark: tenant logo + Apex · HostPilot / product · property name. */
 export function ApexBrandLockup({
   product = "ATS",
   subtitle,
   logoUrl,
   className,
   markSize = 40,
-  eyebrow = "Apex · HotCol",
+  eyebrow = "Apex · HostPilot",
 }: {
   product?: string;
   subtitle?: string;
@@ -121,7 +121,7 @@ export function ApexBrandFooter({ className }: { className?: string }) {
           Apex Solution
         </a>
         {" · "}
-        HotCol
+        HostPilot
       </span>
     </footer>
   );

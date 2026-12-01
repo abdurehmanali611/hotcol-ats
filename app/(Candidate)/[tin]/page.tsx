@@ -138,7 +138,7 @@ export default function CandidateTenantJobsPage() {
             subtitle={tenant?.displayName || tin}
             logoUrl={tenant?.logoUrl}
             markSize={40}
-            eyebrow="Apex · HotCol"
+            eyebrow="Apex · HostPilot"
           />
           <p className="mt-2 max-w-xl text-pretty text-sm leading-relaxed text-muted-foreground">
             Open roles at this property. Apply with your CV — no account needed.

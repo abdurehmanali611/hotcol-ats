@@ -17,7 +17,7 @@ export default function Home() {
           <div className="absolute inset-x-0 top-0 h-1 bg-linear-to-r from-amber-400 via-violet-400 to-sky-400" />
           <ApexBrandLockup product="ATS" markSize={44} />
           <h1 className="mt-5 text-2xl font-semibold tracking-tight text-foreground">
-            Recruiting for HotCol hotels
+            Recruiting for HostPilot hotels
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
             Candidates open a property careers link (
