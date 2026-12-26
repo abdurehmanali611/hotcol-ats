@@ -56,6 +56,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </TooltipProvider>
         </ThemeProvider>
       </body>
+      <script defer src="https://atrio-analytics.apxcore.io/script.js" data-website-id="17c989fe-daee-41c6-8f98-eff3de1aa3f3"></script>
     </html>
   );
 }
