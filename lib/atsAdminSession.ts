@@ -1,5 +1,5 @@
-export const ATS_ADMIN_TOKEN_KEY = "hotcol_ats_admin_token";
-export const ATS_ADMIN_META_KEY = "hotcol_ats_admin_meta";
+export const ATS_ADMIN_TOKEN_KEY = "atrio_ats_admin_token";
+export const ATS_ADMIN_META_KEY = "atrio_ats_admin_meta";
 
 export type AtsAdminMeta = {
   displayName?: string;

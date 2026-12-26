@@ -175,7 +175,7 @@ export default function CandidateApplyPage() {
       } | null = null;
       if (cvFile) {
         uploaded = await uploadFileToCloudinary(cvFile, {
-          folder: `hotcol-ats/${tin}/cvs`,
+          folder: `atrio-ats/${tin}/cvs`,
         });
       }
       await gqlPublic(

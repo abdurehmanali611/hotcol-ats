@@ -19,9 +19,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HostPilot ATS · Apex",
+  title: "Atrio ATS · Apex",
   description:
-    "HostPilot ATS by Apex Solution — public careers by TIN and OTP-gated Admin recruiting.",
+    "Atrio ATS by Apex Solution — public careers by TIN and OTP-gated Admin recruiting.",
 };
 
 /** Keep next-themes storage on dark so hydration never flips back to light. */
